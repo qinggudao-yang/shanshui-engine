@@ -1,0 +1,25 @@
+/** Sample edition labels. Other editions are generated from editions/<id>/edition.json. */
+export const copy = {
+  id: 'sample',
+  title: '纸上',
+  searchPlaceholder: '分组、篇名、短句',
+  searchLabel: '查找分组、篇名或短句',
+  searchTitle: '寻页',
+  searchEmpty: '没有找到相应条目',
+  canvasLabel: '示例地图。用斜杠查找分组、篇名和短句，问号打开偏好与快捷键。',
+  studioEntry: '卷面、字体与页面　 ›',
+  studioLayers: ['分组', '篇名', '要句', '短句'],
+  roles: {
+    group: '分组',
+    work: '篇名',
+    line: '短句',
+    heading: '题签',
+    byline: '署名',
+    body: '正文',
+  },
+  storagePrefix: 'yun.sample.1.',
+  legacyPrefix: 'yun.sample.1.',
+  openingTitle: '开卷',
+  openingAuthor: '入门',
+  reading: 'prose',
+};

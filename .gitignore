@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+dist/
+.venv/
+.DS_Store
+Thumbs.db
+node_modules/
+.generated/
+.artifacts/
+proof/
+
+experiments/
+.codex-*.md
+.codex-progress.md
